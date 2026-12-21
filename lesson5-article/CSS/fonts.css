@@ -2,7 +2,7 @@
   font-family: "Ubuntu";
   src:
     local("Ubuntu"),
-    url(/fonts/Ubuntu-Medium.woff2) format("woff2");
+    url(../fonts/Ubuntu-Medium.woff2) format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -12,7 +12,7 @@
   font-family: "Ubuntu";
   src:
     local("Ubuntu"),
-    url(/fonts/Ubuntu-Regular.woff2) format("woff2");
+    url(../fonts/Ubuntu-Regular.woff2) format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -22,7 +22,7 @@
   font-family: "Ubuntu";
   src:
     local("Ubuntu"),
-    url(/fonts/Ubuntu-Light.woff2) format("woff2");
+    url(../fonts/Ubuntu-Light.woff2) format("woff2");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -32,7 +32,7 @@
   font-family: "Oswald";
   src:
     local("Oswald"),
-    url(/fonts/Oswald-SemiBold.woff2) format("woff2");
+    url(../fonts/Oswald-SemiBold.woff2) format("woff2");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -42,7 +42,7 @@
   font-family: "Oswald";
   src:
     local("Oswald"),
-    url(/fonts/Oswald-Medium.woff2) format("woff2");
+    url(../fonts/Oswald-Medium.woff2) format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
