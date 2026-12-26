@@ -1,0 +1,32 @@
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  min-height: 105px;
+  border-bottom: 1px solid #00000032;
+}
+
+.header-info {
+  font-weight: 300;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-align: right;
+  color: #858e8a;
+}
+
+.header-info p {
+  margin-bottom: 8px;
+}
+
+.header-info a {
+  font-weight: 500;
+  font-size: 18px;
+  color: #2c332f;
+  transition: color 0.2s;
+}
+
+.header-info a:hover {
+  color: #3596ed;
+}
