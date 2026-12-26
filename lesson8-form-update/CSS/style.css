@@ -1,0 +1,121 @@
+html {
+  font-family: sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.form {
+  max-width: 400px;
+  width: 100%;
+  padding: 30px;
+  border: 2px solid black;
+  border-radius: 8px;
+}
+
+.form-group {
+  border: none;
+  padding: 0;
+}
+
+.form-group-title {
+  font-weight: 700;
+  font-style: 18px;
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.label {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 4px 8px;
+  border: 1px solid #333;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.input:disabled,
+.textarea:disabled {
+  opacity: 0.5;
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 30px;
+  max-height: 100px;
+}
+
+.checkbox-label {
+  padding-left: 22px;
+}
+
+.checkbox {
+  position: absolute;
+  appearance: none;
+  display: inline-block;
+  outline: none;
+}
+
+.checkbox::after {
+  content: "";
+  position: absolute;
+  margin-left: -22px;
+  width: 16px;
+  height: 16px;
+  border: 1px solid #333;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.checkbox:checked::after {
+  background:
+    url(../imgs/check-icon.svg) no-repeat center,
+    #9e0303;
+}
+
+.button {
+  padding: 6px 18px;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  background-color: #9e0303;
+  cursor: pointer;
+  transition:
+    opacity 0.2s,
+    background-color 0.3s;
+}
+
+.button:hover {
+  opacity: 0.8;
+}
+.button:not(:disabled):active {
+  background-color: #600707;
+}
+
+.button:disabled,
+.checkbox:disabled::after {
+  opacity: 0.4;
+  background-color: rgb(68, 68, 68);
+  cursor: default;
+}
+
+.input:focus-visible,
+.button:focus-visible,
+.checkbox:focus-visible::after,
+.textarea:focus-visible {
+  outline: 2px solid #9e0303;
+  outline-offset: 2px;
+}
